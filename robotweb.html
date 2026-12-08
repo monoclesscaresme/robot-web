@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EcoBot — روبوت ذكي لحماية البحر</title>
+<meta name="claude:search" content="موقع تعريفي وتسويقي لروبوت عائم يعمل بالطاقة الشمسية لتنظيف الشواطئ من العلب والقناني. فيه لوحة تحكم تجريبية وفوائد الروبوت وشكله وطريقة عمله ونموذج شراء بسعر ٢٠٠٠ دولار ونموذج تواصل. يتكيف مع الجوال والآيباد واللابتوب. يشبه صفحات إطلاق المنتجات.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap">
+<style>
+:root{--bg:#F4F9FC;--card:#FFFFFF;--tx:#0B2540;--mu:#4A6580;--ac:#0B7F72;--acx:#FFFFFF;--ln:#D3E2EC;--chip:#E1F2EF;--pr:#9A5B00;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07182E;--card:#0F2A4A;--tx:#F2F7FB;--mu:#9FB6CC;--ac:#2DD4BF;--acx:#052018;--ln:#2A4A6E;--chip:#14405F;--pr:#FFC233}}
+:root[data-theme="dark"]{--bg:#07182E;--card:#0F2A4A;--tx:#F2F7FB;--mu:#9FB6CC;--ac:#2DD4BF;--acx:#052018;--ln:#2A4A6E;--chip:#14405F;--pr:#FFC233}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(120px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Tajawal,"Segoe UI",Tahoma,sans-serif;line-height:1.7}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+.hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--ln)}
+.hd .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 16px}
+.br{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;direction:ltr;padding:6px 0}
+.br img{height:44px;width:auto}
+.nv{display:flex;gap:2px;overflow-x:auto;flex:1 1 100%;order:3}
+.nv a{min-height:44px;padding:0 14px;display:flex;align-items:center;color:var(--mu);font-weight:700;text-decoration:none;white-space:nowrap}
+.nv a:hover{color:var(--ac)}
+section{padding:48px 0}
+h1{font-size:clamp(32px,5.4vw,56px);line-height:1.25;margin:0 0 14px}
+h2{font-size:clamp(25px,3.4vw,36px);margin:0 0 8px}
+h3{font-size:18px;margin:0}
+p{margin:0}
+.mu{color:var(--mu)}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--mu);max-width:36em}
+.hero{display:grid;gap:32px;align-items:center}
+.pill{display:inline-block;background:var(--chip);color:var(--ac);border-radius:999px;padding:6px 16px;font-weight:700;font-size:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:16px;font:800 17px Tajawal,sans-serif;border:0;background:var(--ac);color:var(--acx);cursor:pointer;text-decoration:none}
+.bt.gh{background:transparent;color:var(--tx);border:1.5px solid var(--ln)}
+.cd{background:var(--card);border:1px solid var(--ln);border-radius:20px;padding:20px}
+.gr{display:grid;gap:16px;margin-top:24px}
+.it{display:flex;gap:14px;align-items:flex-start}
+.nm{flex:none;width:44px;height:44px;border-radius:14px;background:var(--chip);color:var(--ac);display:grid;place-items:center;font-weight:800;font-size:18px}
+.hl{display:grid;place-items:center}
+.hl img{width:min(78%,380px);height:auto}
+.cam{height:200px;border-radius:14px;background:linear-gradient(#2A6FA3,#0F3F66 45%,#0A2C4B);position:relative;overflow:hidden}
+.bx{position:absolute;top:96px;right:42%;width:96px;height:68px;border:3px solid #3CFF8C;border-radius:6px}
+.bx span{position:absolute;top:-26px;right:-3px;background:#3CFF8C;color:#04210F;font:800 12px Tajawal,sans-serif;padding:3px 8px;direction:ltr;white-space:nowrap}
+.st{font-size:28px;font-weight:800}
+.pr{color:var(--pr);font-size:clamp(34px,5vw,48px);font-weight:800;direction:ltr;text-align:right}
+.fm{display:grid;gap:14px}
+.fd{display:grid;gap:6px}
+.lb{font-weight:700;font-size:14px;color:var(--mu)}
+.in{min-height:48px;border-radius:14px;border:1.5px solid var(--ln);background:var(--card);color:var(--tx);padding:0 14px;font:400 16px Tajawal,sans-serif;width:100%}
+textarea.in{padding:12px 14px;min-height:130px}
+.q{width:48px;height:48px;border-radius:14px;border:1.5px solid var(--ln);background:transparent;color:var(--tx);font:800 22px Tajawal,sans-serif;cursor:pointer}
+.sv{width:100%;height:auto}
+.ok{min-height:1.6em;color:var(--ac);font-weight:700}
+footer{padding:28px 0 40px;border-top:1px solid var(--ln);color:var(--mu);text-align:center}
+@media (min-width:640px){.g2,.g3,.g5{grid-template-columns:repeat(2,1fr)}.fm{grid-template-columns:1fr 1fr}.full{grid-column:1/-1}}
+@media (min-width:900px){.nv{flex:0 1 auto;order:0}.hd .w{flex-wrap:nowrap}}
+@media (min-width:1024px){.hero{grid-template-columns:1.1fr .9fr}.g3{grid-template-columns:repeat(3,1fr)}.g5{grid-template-columns:repeat(5,1fr)}.sp{grid-template-columns:1fr 1fr}section{padding:72px 0}.g5 .it{flex-direction:column}}
+.sp{grid-template-columns:1fr}
+@media (min-width:1024px){.sp{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="hd"><div class="w">
+<div class="br"><img src="ecobot_logo.png" alt="شعار EcoBot"><span>EcoBot</span></div>
+<nav class="nv" aria-label="التنقل">
+<a href="#look">المنتج</a><a href="#benefits">الفوائد</a><a href="#how">طريقة العمل</a><a href="#dash">لوحة التحكم</a><a href="#buy">شراء</a><a href="#contact">تواصل</a>
+</nav></div></header>
+<main>
+<section><div class="w hero">
+<div>
+<span class="pill">وصل المنتج الجديد</span>
+<h1 style="margin-top:14px">روبوت ذكي يعمل بالطاقة الشمسية لحماية بحرنا</h1>
+<p class="lead">EcoBot يكتشف العلب والقناني الطافية بالذكاء الاصطناعي، ويتجه إليها ويلتقطها، ثم يكمل دوريته أمام الشاطئ تلقائياً.</p>
+<div class="row" style="margin:18px 0"><span class="pill">طاقة شمسية</span><span class="pill">رؤية حاسوبية</span><span class="pill">تجنّب العوائق</span></div>
+<div class="row"><a class="bt" href="#buy">اشترِ الآن</a><a class="bt gh" href="#look">اكتشف المنتج</a></div>
+</div>
+<div class="hl"><img src="ecobot_logo.png" alt="شعار EcoBot: قارب شراعي وشمس وموج"></div>
+</div></section>
+
+<section id="benefits"><div class="w">
+<h2>فوائد EcoBot</h2><p class="mu">لماذا يحمي بحرنا بذكاء؟</p>
+<div class="gr g3">
+<div class="cd it"><span class="nm">١</span><div><h3>طاقة شمسية متجددة</h3><p class="mu">يعمل بلوحة شمسية فوق الجهاز.</p></div></div>
+<div class="cd it"><span class="nm">٢</span><div><h3>رؤية حاسوبية</h3><p class="mu">يكتشف العلب والقناني بالذكاء الاصطناعي.</p></div></div>
+<div class="cd it"><span class="nm">٣</span><div><h3>تحديد دقيق للموقع</h3><p class="mu">يعرف إن كانت النفاية يمين أو يسار أو منتصف.</p></div></div>
+<div class="cd it"><span class="nm">٤</span><div><h3>تجنّب العوائق</h3><p class="mu">يبتعد عن أي عائق أقرب من ٦٠ سم.</p></div></div>
+<div class="cd it"><span class="nm">٥</span><div><h3>تنظيف ذاتي</h3><p class="mu">يدور أمام الشاطئ ويمسحه تلقائياً.</p></div></div>
+<div class="cd it"><span class="nm">٦</span><div><h3>حماية البيئة البحرية</h3><p class="mu">يجمع النفايات التي تجلبها الأمواج والرياح.</p></div></div>
+</div></div></section>
+
+<section id="look"><div class="w">
+<h2>شكل المنتج</h2><p class="mu">روبوت أصفر عائم بلوحة شمسية وكاميرا وشبكة جمع.</p>
+<div class="gr sp">
+<div class="cd"><svg class="sv" viewBox="0 0 340 210" role="img" aria-label="رسم للروبوت مع لوحة شمسية وكاميرا وحساس وشبكة وعوامات">
+<rect x="30" y="140" width="270" height="20" rx="10" fill="#17171B"/><rect x="20" y="152" width="270" height="22" rx="11" fill="#2A2A30"/>
+<rect x="10" y="146" width="18" height="38" rx="6" fill="#F6CA16"/><rect x="282" y="146" width="18" height="38" rx="6" fill="#F6CA16"/>
+<path d="M70 152L78 112M258 152L250 112" stroke="#F6CA16" stroke-width="8" stroke-linecap="round"/>
+<polygon points="252,100 288,90 304,150 262,160" fill="#101012" fill-opacity=".75" stroke="#666"/>
+<rect x="60" y="66" width="210" height="48" fill="#F6CA16"/>
+<polygon points="54,66 266,66 288,48 76,48" fill="#0E2254" stroke="#CBD3E0" stroke-width="2"/>
+<circle cx="66" cy="44" r="14" fill="#ECECF2"/><circle cx="66" cy="44" r="9" fill="#2D2D34"/><circle cx="66" cy="44" r="4" fill="#CD2896"/>
+<rect x="76" y="120" width="40" height="24" rx="7" fill="#1C8056"/><circle cx="88" cy="132" r="6" fill="#CDD2D7"/><circle cx="104" cy="132" r="6" fill="#CDD2D7"/>
+<path d="M0 178q20-8 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t20 0" stroke="#4FB3E8" stroke-width="3" fill="none"/>
+<g font-family="Tajawal,sans-serif" font-size="13" font-weight="800" text-anchor="middle" fill="#241A00">
+<circle cx="170" cy="22" r="11" fill="#FFC233"/><text x="170" y="27">1</text><circle cx="30" cy="22" r="11" fill="#FFC233"/><text x="30" y="27">2</text>
+<circle cx="140" cy="132" r="11" fill="#FFC233"/><text x="140" y="137">3</text><circle cx="322" cy="124" r="11" fill="#FFC233"/><text x="322" y="129">4</text>
+<circle cx="160" cy="198" r="11" fill="#FFC233"/><text x="160" y="203">5</text></g></svg></div>
+<div style="display:grid;gap:12px;align-content:start">
+<div class="cd it"><span class="nm">1</span><div><h3>لوحة شمسية</h3><p class="mu">مصدر الطاقة المتجددة.</p></div></div>
+<div class="cd it"><span class="nm">2</span><div><h3>كاميرا أمامية</h3><p class="mu">عين الرؤية الحاسوبية.</p></div></div>
+<div class="cd it"><span class="nm">3</span><div><h3>حساس المسافة</h3><p class="mu">يتجنب العوائق قبل ٦٠ سم.</p></div></div>
+<div class="cd it"><span class="nm">4</span><div><h3>شبكة جمع</h3><p class="mu">تلتقط النفايات الطافية.</p></div></div>
+<div class="cd it"><span class="nm">5</span><div><h3>عوامات أسطوانية</h3><p class="mu">تثبّته على سطح الماء.</p></div></div>
+</div></div></div></section>
+
+<section id="how"><div class="w">
+<h2>كيف يعمل EcoBot؟</h2><p class="mu">من رؤية الكاميرا إلى حركة المحركات.</p>
+<div class="gr g5">
+<div class="cd it"><span class="nm">١</span><div><h3>الكاميرا ترى</h3><p class="mu">رؤية حاسوبية على Raspberry Pi تكتشف العلبة أو القنينة.</p></div></div>
+<div class="cd it"><span class="nm">٢</span><div><h3>تحديد الموقع</h3><p class="mu">يعرف هل هي يمين أو يسار أو منتصف.</p></div></div>
+<div class="cd it"><span class="nm">٣</span><div><h3>إرسال الإشارات</h3><p class="mu">Raspberry Pi إلى Arduino، ثم إلى ESC للتحكم بالمحركات.</p></div></div>
+<div class="cd it"><span class="nm">٤</span><div><h3>الحركة نحوها</h3><p class="mu">فرق سرعة المحركين يوجّهه، وفي المنتصف يتقدم مباشرة ويلتقطها.</p></div></div>
+<div class="cd it"><span class="nm">٥</span><div><h3>الأمان والدورية</h3><p class="mu">يتجنب العوائق قبل ٦٠ سم، ويدور أمام الشاطئ تلقائياً.</p></div></div>
+</div></div></section>
+
+<section id="dash"><div class="w">
+<h2>لوحة التحكم</h2><p class="mu">نموذج لواجهة المستخدم. الأرقام أماكن محجوزة.</p>
+<div class="gr sp">
+<div class="cd"><div class="cam"><div class="bx"><span>bottle 94%</span></div></div><p class="mu" style="text-align:center;margin-top:8px">بث الكاميرا الأمامية</p></div>
+<div style="display:grid;gap:12px;align-content:start">
+<div class="row" style="align-items:stretch"><div class="cd" style="flex:1"><span class="mu">البطارية</span><p class="st">[٠٠]%</p></div><div class="cd" style="flex:1"><span class="mu">الشحن الشمسي</span><p class="st">نشط</p></div></div>
+<button class="bt" type="button">بدء الدورية أمام الشاطئ</button>
+<button class="bt gh" type="button">إعادة الروبوت إلى الشاطئ</button>
+</div></div></div></section>
+
+<section id="buy"><div class="w">
+<h2>شراء الروبوت</h2>
+<div class="gr sp" style="align-items:start">
+<div class="cd" style="display:grid;gap:14px">
+<div class="it" style="align-items:center"><img src="ecobot_logo.png" alt="" style="width:84px;height:auto"><div><h3>روبوت EcoBot</h3><p class="mu">روبوت ذكي يعمل بالطاقة الشمسية لحماية بحرنا.</p></div></div>
+<div><span class="mu">السعر</span><p class="pr">$2,000</p></div>
+<div><span class="mu">مدة التوصيل المقدرة</span><p class="st">شهر واحد</p></div>
+<div class="row" style="justify-content:space-between"><span class="mu">الكمية</span><div class="row"><button class="q" id="minus" type="button" aria-label="إنقاص الكمية">−</button><span class="st" id="qty" style="min-width:34px;text-align:center">1</span><button class="q" id="plus" type="button" aria-label="زيادة الكمية">+</button></div></div>
+<div class="row" style="justify-content:space-between;border-top:1px solid var(--ln);padding-top:14px"><h3>المجموع</h3><span class="st" id="tot" style="direction:ltr">$2,000</span></div>
+<p class="mu">مدة التوصيل تقديرية وقد تختلف حسب بلدك.</p>
+</div>
+<form class="cd fm" id="buyf">
+<div class="fd"><label class="lb" for="bn">الاسم الكامل</label><input class="in" id="bn" required placeholder="اكتب اسمك"></div>
+<div class="fd"><label class="lb" for="bc">الدولة</label><input class="in" id="bc" required placeholder="اكتب اسم الدولة"></div>
+<div class="fd full"><label class="lb" for="ba">عنوان التوصيل</label><input class="in" id="ba" required placeholder="المدينة، الحي، الشارع"></div>
+<div class="fd full"><label class="lb" for="bw">العنوان الوطني</label><input class="in" id="bw" placeholder="اكتب عنوانك الوطني"></div>
+<div class="full"><button class="bt" type="submit" style="width:100%">تأكيد الطلب</button></div>
+<p class="ok full" id="buyfs" role="status"></p>
+</form></div></div></section>
+
+<section id="contact"><div class="w">
+<h2>تواصل معنا</h2><p class="mu">اقتراحاتك تساعدنا نطوّر EcoBot.</p>
+<form class="cd fm" id="conf" style="margin-top:24px">
+<div class="fd full"><label class="lb" for="ct">نوع الرسالة</label><select class="in" id="ct"><option>اقتراح</option><option>ملاحظة</option><option>تعاون</option></select></div>
+<div class="fd"><label class="lb" for="cn">الاسم</label><input class="in" id="cn" required placeholder="اكتب اسمك"></div>
+<div class="fd"><label class="lb" for="cc">البريد أو رقم الجوال</label><input class="in" id="cc" required placeholder="للرد عليك"></div>
+<div class="fd full"><label class="lb" for="cm">رسالتك</label><textarea class="in" id="cm" required placeholder="اكتب اقتراحك هنا"></textarea></div>
+<div class="full"><button class="bt" type="submit" style="width:100%">إرسال</button></div>
+<p class="ok full" id="confs" role="status"></p>
+<p class="mu full">البريد: [البريد الإلكتروني] · الهاتف: [رقم التواصل]</p>
+</form></div></section>
+</main>
+<footer><div class="w">© EcoBot — بحر أنظف بطاقة متجددة</div></footer>
+<script>
+var n=1,q=document.getElementById('qty'),t=document.getElementById('tot');
+function up(){q.textContent=n;t.textContent='$'+(2000*n).toLocaleString('en-US');}
+document.getElementById('minus').addEventListener('click',function(){n=Math.max(1,n-1);up();});
+document.getElementById('plus').addEventListener('click',function(){n=Math.min(99,n+1);up();});
+[['buyf','هذا نموذج تجريبي: لم يُرسل أي طلب ولم يُسحب أي مبلغ.'],['conf','هذا نموذج تجريبي: لم تُرسل رسالتك بعد.']].forEach(function(p){
+document.getElementById(p[0]).addEventListener('submit',function(e){e.preventDefault();document.getElementById(p[0]+'s').textContent=p[1];});});
+</script>
+</body>
+</html>
